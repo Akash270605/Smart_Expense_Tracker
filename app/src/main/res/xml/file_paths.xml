@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- This allows access to getExternalFilesDir(Environment.DIRECTORY_DOCUMENTS) -->
+    <external-files-path name="my_docs" path="Documents" />
+</paths>
